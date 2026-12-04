@@ -1,0 +1,8 @@
+# fips-meshoptimizer
+---
+
+exports:
+    header-dirs:
+        - meshoptimizer/src
+    modules:
+        meshoptimizer: .
